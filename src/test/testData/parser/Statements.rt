@@ -1,0 +1,38 @@
+fn statements() {
+    #![allow(unused)]
+    let a;
+    let b: u8;
+    let c = 1;
+    let d: u8 = 1;
+    let Some(e) = f else { return };
+    #[allow(a)] let g = 1;
+    ;
+    call();
+    #[cfg(test)] call();
+    if a { }
+    if a { }.b();
+    match a { }?;
+    macro_call! { a b };
+    macro_call! { a b }
+    macro_call!(a, b);
+    path::to::m![1, 2];
+    m! { }.f();
+    prove! { x ≤ 100 };
+    prove! { x ≤ 100 } *a = 1;
+    use a::b;
+    const A: u8 = 1;
+    static B: u8 = 1;
+    fn nested<T>(x: T) -> T { x }
+    struct S;
+    impl S { fn f() {} }
+    #[derive(Clone)] enum E { A }
+    macro_rules! m { () => {}; }
+    unsafe fn g() {}
+    safe fn h();
+    tail
+}
+
+fn tail_block() -> u8 { { 1 } }
+fn tail_if() -> u8 { if a { 1 } else { 2 } }
+fn no_tail() { a; }
+fn empty() {}

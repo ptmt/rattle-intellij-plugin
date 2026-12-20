@@ -1,0 +1,15 @@
+fn tokens(a: Vec<Vec<u8>>, b: &&u8, c: Option<Option<Vec<u8>>>) -> Vec<<T as X>::Y> {
+    let x: Vec<Vec<u8>>= v;
+    let y = a >> b >= c;
+    let f = || a || b;
+    let g = &&a && &b;
+    let h = a < b && c > d;
+    x >>= 1;
+    x <<= 1;
+    match p { &&q => q, A | B => 0 }
+    pair.0.1.2;
+    t.0 .1;
+    1..2;
+    1.0..2.0;
+    a.0..b.1;
+}

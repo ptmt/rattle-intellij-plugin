@@ -1,0 +1,23 @@
+#![no_std]
+#![cfg_attr(test, allow(unused))]
+#[derive(Clone, Copy, b::C)]
+#[path = "other.rt"]
+#[lang = "ref_slice"]
+#[doc = "text"]
+#[cfg(test)]
+#[macro_use]
+#[macro_export]
+#[macro_derive(attributes(error, from))]
+#[unsafe(no_mangle)]
+#[clippy::all]
+#[inline(always)]
+#[total]
+struct S {
+    #[allow(unused)] pub a: u8,
+}
+fn f(#[allow(unused)] a: u8, #[cfg(a)] &self) {}
+pub fn a() {}
+pub(crate) fn b() {}
+pub(super) fn c() {}
+pub(self) fn d() {}
+pub(in crate::a::b) fn e() {}

@@ -1,0 +1,37 @@
+fn control() {
+    if a { b } else if c { d } else { e }
+    if let Some(x) = a && x > 0 && let Ok(y) = f(x) { y }
+    if x == LIMIT { } else { }
+    match a { A => 1, B(x) if x > 0 => { 2 } C | D => 3, _ => return, }
+    match a { #[cfg(a)] A => {} }
+    'outer: loop { break 'outer 1; }
+    'w: while a < b { continue 'w; }
+    while let Some(x) = it.next() { }
+    for (i, x) in xs.iter().enumerate() { }
+    'b: { break 'b; }
+    unsafe { a }
+    const { 1 }
+    async { a }.await;
+    async move requires { ⊤ } { a };
+    do { a } finally { b }
+    let v = if a { 1 } else { 2 } + 3;
+    let w = match a { _ => 1 }.f();
+    return;
+    return a + b;
+    break;
+    loop { break a; }
+}
+
+fn closures() {
+    || 1;
+    |a| a + 1;
+    |a: u8, (b, c): (u8, u8), &d| a;
+    move || { a };
+    async move |a| a;
+    |a| -> u8 { a };
+    |a| -> u8 ensures { result ≡ a } { a };
+    || total_if { ⊤ } {};
+    #[inline] |#[allow(unused)] a| a;
+    f(|x| x, |y| y);
+    a || b;
+}

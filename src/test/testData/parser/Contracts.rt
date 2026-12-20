@@ -1,0 +1,29 @@
+ghost { from Rattle.specs use Behind, Copying };
+ghost total = { λ x. x };
+ghost Value: { Type 0 };
+ghost Both: { Type 0 } = { ⊤ };
+
+pub struct Verdict<level l> logic l {
+    kept: Vec<Name>,
+    pub ghost was_checked: { ∥ (WasChecked {l}) kept ∥₁ },
+}
+
+fn write_all(mut bytes: &[u8]) -> Result<(), Errno>
+    ghost limit: { ℕ }
+    requires io { specs.Behind io.old bytes.now × (length bytes.now ≤ 4096) }
+    requires* known { x }
+    always io { specs.Own specs.Copying io.log }
+    ensures* io { elim result [ Ok _ ↦ specs.Behind io.new [] | Err _ ↦ «fail-state» ] }
+    panics_only_if { ¬ fits }
+    total_if { ⊤ }
+    spec { λ run. run }
+    canceled { ⊤ }
+{
+    prove! { length bytes.now ≤ 4096 };
+    Ok(())
+}
+
+fn count_if<level l>(is_wanted: bool) where l >= 1 logic l {}
+fn comments() ensures {
+    a {- 6" -} -- " }} requires { False
+} {}

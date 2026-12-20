@@ -1,0 +1,62 @@
+fn operators() {
+    a = b += c;
+    a || b && c == d | e ^ f & g << h + i * j as u8;
+    a >>= b >> c >= d > e;
+    a <<= b << c <= d < e;
+    a &= b & c && d;
+    a |= b | c || d;
+    a - b - c;
+    -a;
+    !a;
+    *a;
+    &a;
+    &mut a;
+    &&a;
+    &pin mut a;
+    &pin const a;
+    &raw const a;
+    &raw mut a.b;
+    a..b;
+    a..=b;
+    a..;
+    ..b;
+    ..;
+    a as u8 as u16;
+    _ = a;
+    (a, b) = c;
+}
+
+fn postfix() {
+    f(a, b,);
+    a.b.c;
+    a.0.1;
+    a.f(b).g::<T>(c);
+    a[0][b..];
+    a?.b?;
+    a.await;
+    a::b::<T>::c();
+    <T as Trait>::f(x);
+    Vec::<u8>::new();
+    (a)(b);
+    1.max(2);
+    1.5.floor();
+}
+
+fn literals() {
+    (1, 0xff_u8, 0b1010, 0o77, 1.5e-3f64, 1., 1e10, "s", r#"raw "q""#, b"b", c"c", 'c', b'c', '\n', true, false);
+    [1, 2, 3];
+    [];
+    [0; 16];
+    ();
+    (a,);
+    (a);
+}
+
+fn structs() {
+    Point { x, y: 1, ..base };
+    Point { 0: a, 1: b };
+    a::b::Point::<T> { x };
+    Point { x, .. } = p;
+    Self { x: 1 };
+    Unit {};
+}

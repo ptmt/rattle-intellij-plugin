@@ -1,0 +1,6 @@
+fn f<'a, 'b: 'a + 'static, T, U: Copy + ?Sized + 'a = u8, const N: usize, const M: usize = { 2 * 4 }, const K: i8 = -1, #[attr] V, level l>() {}
+fn g<T>() where T: Into<U> + for<'c> Fn(&'c T) -> U, 'a: 'b, for<'d> &'d T: Copy, Vec<T>: Sized, {}
+fn h() -> impl Fn() -> u8 + Drop + use<'a, T> {}
+struct S<T: Trait<Assoc = u8>>(T) where T: Clone;
+impl<T, const N: usize> Trait<T> for [T; N] where T: Copy {}
+trait T<A>: Super<A> + 'static where A: Sized {}

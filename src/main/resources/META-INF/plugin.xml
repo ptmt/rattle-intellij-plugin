@@ -1,0 +1,159 @@
+<idea-plugin>
+    <id>com.anthropic.rattle.ide</id>
+    <name>Rattle</name>
+    <vendor>Rattle IDE Contributors</vendor>
+    <description><![CDATA[
+        Language support for Anthropic's Rattle dependently typed programming language (<code>.rt</code>)
+        and the AnTT proof assistant (<code>.antt</code>).
+        <ul>
+            <li>Syntax highlighting, PSI parsing, brace matching, commenting, and folding for Rattle and AnTT</li>
+            <li>Embedded AnTT language injection inside <code>requires</code>, <code>ensures</code>, <code>always</code>, <code>ghost</code>, and <code>prove!</code> contract blocks</li>
+            <li>Structure view, Go to Symbol, Find Usages, and completion of the names in scope</li>
+            <li>Reference resolution through modules, <code>use</code> imports, libraries, and the types of receivers</li>
+            <li>Rename (also in place), Safe Delete, Introduce Variable, Extract Function, and Change Signature (with trait/impl and contract updates)</li>
+            <li>Inline usage counts (Code Vision) above Rattle types, functions, methods, constants, and statics</li>
+            <li>AnTT LSP server integration (<code>antt lsp --stdio</code>)</li>
+            <li>Indexing of Rattle and AnTT sources in projects opened with the Bazel plugin</li>
+            <li>External formatting via <code>rattle_format</code> and <code>antt fmt</code>, plus Bazel and AnTT run configurations</li>
+        </ul>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.lang</depends>
+    <depends optional="true" config-file="rattle-lsp.xml">com.intellij.modules.lsp</depends>
+    <depends optional="true" config-file="rattle-bazel.xml">org.jetbrains.bazel</depends>
+
+    <resource-bundle>messages.RattleBundle</resource-bundle>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <!-- Rattle (.rt) -->
+        <fileType
+                name="Rattle"
+                implementationClass="com.anthropic.rattle.ide.rattle.RattleFileType"
+                fieldName="INSTANCE"
+                language="Rattle"
+                extensions="rt"/>
+        <lang.parserDefinition
+                language="Rattle"
+                implementationClass="com.anthropic.rattle.ide.rattle.parser.RattleParserDefinition"/>
+        <lang.syntaxHighlighterFactory
+                language="Rattle"
+                implementationClass="com.anthropic.rattle.ide.rattle.highlight.RattleSyntaxHighlighterFactory"/>
+        <colorSettingsPage
+                implementation="com.anthropic.rattle.ide.rattle.highlight.RattleColorSettingsPage"/>
+        <annotator
+                language="Rattle"
+                implementationClass="com.anthropic.rattle.ide.rattle.highlight.RattleAnnotator"/>
+        <lang.commenter
+                language="Rattle"
+                implementationClass="com.anthropic.rattle.ide.rattle.editor.RattleCommenter"/>
+        <lang.braceMatcher
+                language="Rattle"
+                implementationClass="com.anthropic.rattle.ide.rattle.editor.RattlePairedBraceMatcher"/>
+        <lang.foldingBuilder
+                language="Rattle"
+                implementationClass="com.anthropic.rattle.ide.rattle.editor.RattleFoldingBuilder"/>
+        <lang.quoteHandler
+                language="Rattle"
+                implementationClass="com.anthropic.rattle.ide.rattle.editor.RattleQuoteHandler"/>
+        <lang.psiStructureViewFactory
+                language="Rattle"
+                implementationClass="com.anthropic.rattle.ide.rattle.navigation.RattleStructureViewFactory"/>
+        <gotoSymbolContributor
+                implementation="com.anthropic.rattle.ide.rattle.navigation.RattleGotoSymbolContributor"/>
+        <lang.findUsagesProvider
+                language="Rattle"
+                implementationClass="com.anthropic.rattle.ide.rattle.navigation.RattleFindUsagesProvider"/>
+        <completion.contributor
+                language="Rattle"
+                implementationClass="com.anthropic.rattle.ide.rattle.completion.RattleCompletionContributor"/>
+        <fileBasedIndex
+                implementation="com.anthropic.rattle.ide.rattle.index.RattleDeclarationIndex"/>
+        <fileBasedIndex
+                implementation="com.anthropic.rattle.ide.rattle.index.RattleImplIndex"/>
+        <fileBasedIndex
+                implementation="com.anthropic.rattle.ide.rattle.index.RattleTraitMemberIndex"/>
+        <codeInsight.daemonBoundCodeVisionProvider
+                implementation="com.anthropic.rattle.ide.rattle.codevision.RattleUsagesCodeVisionProvider"/>
+        <lang.refactoringSupport
+                language="Rattle"
+                implementationClass="com.anthropic.rattle.ide.rattle.refactoring.RattleRefactoringSupportProvider"/>
+        <lang.namesValidator
+                language="Rattle"
+                implementationClass="com.anthropic.rattle.ide.rattle.refactoring.RattleNamesValidator"/>
+        <renamePsiElementProcessor
+                implementation="com.anthropic.rattle.ide.rattle.refactoring.RattleRenameProcessor"
+                order="first"/>
+        <renameInputValidator
+                implementation="com.anthropic.rattle.ide.rattle.refactoring.RattleLifetimeRenameValidator"/>
+        <multiHostInjector
+                implementation="com.anthropic.rattle.ide.rattle.injection.RattleAnTTInjector"/>
+
+        <!-- AnTT (.antt) -->
+        <fileType
+                name="AnTT"
+                implementationClass="com.anthropic.rattle.ide.antt.AnTTFileType"
+                fieldName="INSTANCE"
+                language="AnTT"
+                extensions="antt"/>
+        <lang.parserDefinition
+                language="AnTT"
+                implementationClass="com.anthropic.rattle.ide.antt.parser.AnTTParserDefinition"/>
+        <lang.syntaxHighlighterFactory
+                language="AnTT"
+                implementationClass="com.anthropic.rattle.ide.antt.highlight.AnTTSyntaxHighlighterFactory"/>
+        <colorSettingsPage
+                implementation="com.anthropic.rattle.ide.antt.highlight.AnTTColorSettingsPage"/>
+        <annotator
+                language="AnTT"
+                implementationClass="com.anthropic.rattle.ide.antt.highlight.AnTTAnnotator"/>
+        <lang.commenter
+                language="AnTT"
+                implementationClass="com.anthropic.rattle.ide.antt.editor.AnTTCommenter"/>
+        <lang.braceMatcher
+                language="AnTT"
+                implementationClass="com.anthropic.rattle.ide.antt.editor.AnTTPairedBraceMatcher"/>
+        <lang.foldingBuilder
+                language="AnTT"
+                implementationClass="com.anthropic.rattle.ide.antt.editor.AnTTFoldingBuilder"/>
+        <lang.quoteHandler
+                language="AnTT"
+                implementationClass="com.anthropic.rattle.ide.antt.editor.AnTTQuoteHandler"/>
+        <lang.psiStructureViewFactory
+                language="AnTT"
+                implementationClass="com.anthropic.rattle.ide.antt.navigation.AnTTStructureViewFactory"/>
+        <gotoSymbolContributor
+                implementation="com.anthropic.rattle.ide.antt.navigation.AnTTGotoSymbolContributor"/>
+        <lang.findUsagesProvider
+                language="AnTT"
+                implementationClass="com.anthropic.rattle.ide.antt.navigation.AnTTFindUsagesProvider"/>
+        <completion.contributor
+                language="AnTT"
+                implementationClass="com.anthropic.rattle.ide.antt.completion.AnTTCompletionContributor"/>
+        <fileBasedIndex
+                implementation="com.anthropic.rattle.ide.antt.index.AnTTDeclarationIndex"/>
+        <lang.refactoringSupport
+                language="AnTT"
+                implementationClass="com.anthropic.rattle.ide.antt.refactoring.AnTTRefactoringSupportProvider"/>
+
+        <!-- Toolchain settings, formatting, and run configurations -->
+        <applicationConfigurable
+                parentId="language"
+                instance="com.anthropic.rattle.ide.toolchain.RattleConfigurable"
+                id="com.anthropic.rattle.ide.toolchain.RattleConfigurable"
+                key="settings.rattle.displayName"
+                bundle="messages.RattleBundle"/>
+        <formattingService
+                implementation="com.anthropic.rattle.ide.format.RattleExternalFormattingService"/>
+        <notificationGroup
+                id="Rattle Formatting"
+                displayType="BALLOON"/>
+        <configurationType
+                implementation="com.anthropic.rattle.ide.run.RattleRunConfigurationType"/>
+        <runConfigurationProducer
+                implementation="com.anthropic.rattle.ide.run.RattleRunConfigurationProducer"/>
+        <runLineMarkerContributor
+                language="Rattle"
+                implementationClass="com.anthropic.rattle.ide.run.RattleRunLineMarkerContributor"/>
+    </extensions>
+</idea-plugin>

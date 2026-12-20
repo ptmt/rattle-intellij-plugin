@@ -1,0 +1,40 @@
+fn patterns() {
+    let x = 0;
+    let mut y = 0;
+    let ref z = 0;
+    let ref pin mut w = 0;
+    let pin const v = 0;
+    let whole @ Some(_) = a;
+    let _ = 0;
+    let (a, .., b) = t;
+    let (single,) = t;
+    let (paren) = t;
+    let () = t;
+    let [first, rest @ .., last] = s;
+    let [] = s;
+    let &x = r;
+    let &mut x = r;
+    let &&x = r;
+    let Kind::Plain = k;
+    let Some(x) = o;
+    let a::b::Pair(x, _) = p;
+    let Point { x, y: 0, ref mut z, 0: first, .. } = p;
+    let Empty {} = e;
+    let <T as Trait>::CONST = c;
+    let pat!(x) = m;
+    match n {
+        0 => a,
+        -1 => a,
+        "text" | 'c' | b'c' | true => a,
+        0..=9 => a,
+        'a'..'z' => a,
+        ..=MAX => a,
+        MIN.. => a,
+        i32::MIN..=-1 => a,
+        | A | B(_) | C { .. } => a,
+        Some(None | Some(_)) => a,
+        LIMIT => a,
+        None => a,
+        self::LIMIT => a,
+    }
+}

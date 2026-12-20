@@ -1,0 +1,22 @@
+macro_rules! counters {
+    ($($name:ident: $integer:ty, $limit:literal;)*) => {$(
+        pub fn $name(count: $integer) -> $integer
+            requires { count < $limit }
+        {
+            count + 1 >> 2 && true || false
+        }
+    )*};
+}
+macro_rules! line { () => { builtin # line }; }
+macro_rules! paren (($a:expr) => ($a));
+counters! { next_small: u8, 255; next_large: u16, 65535; }
+vec![1, 2, (3, [4])];
+#[macro_export] macro_rules! exported { () => {} }
+crate::path::to_macro!(a);
+
+fn uses() -> make_type!(u8) {
+    let make_pat!(x) = vec![1, 2, 3];
+    assert_eq!(a, b, "{}", c);
+    let y = matches!(k, Kind::A(x) if x > 0);
+    prove! { length bytes.now ≤ 4096 };
+}

@@ -1,0 +1,6 @@
+<idea-plugin>
+    <extensions defaultExtensionNs="com.intellij">
+        <platform.lsp.serverSupportProvider
+                implementation="com.anthropic.rattle.ide.lsp.AnTTLspServerSupportProvider"/>
+    </extensions>
+</idea-plugin>

@@ -1,0 +1,1734 @@
+kotlin version: 2.5.0
+error message: org.jetbrains.kotlin.codegen.CompilationException: Back-end (JVM) Internal error: Couldn't transform method node:
+<clinit> ()V:
+   L0
+    LINENUMBER 11 L0
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "COPY"
+    ICONST_0
+    LDC "copy"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.COPY : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L1
+    LINENUMBER 12 L1
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "CLONE"
+    ICONST_1
+    LDC "clone"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.CLONE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L2
+    LINENUMBER 13 L2
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DROP"
+    ICONST_2
+    LDC "drop"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DROP : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L3
+    LINENUMBER 14 L3
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SEND"
+    ICONST_3
+    LDC "send"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SEND : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L4
+    LINENUMBER 15 L4
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SYNC"
+    ICONST_4
+    LDC "sync"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SYNC : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L5
+    LINENUMBER 16 L5
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "UNPIN"
+    ICONST_5
+    LDC "unpin"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.UNPIN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L6
+    LINENUMBER 17 L6
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "FN"
+    BIPUSH 6
+    LDC "fn"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.FN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L7
+    LINENUMBER 18 L7
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "FN_MUT"
+    BIPUSH 7
+    LDC "fn_mut"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.FN_MUT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L8
+    LINENUMBER 19 L8
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "FN_ONCE"
+    BIPUSH 8
+    LDC "fn_once"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.FN_ONCE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L9
+    LINENUMBER 20 L9
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DEREF"
+    BIPUSH 9
+    LDC "deref"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DEREF : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L10
+    LINENUMBER 21 L10
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DEREF_MUT"
+    BIPUSH 10
+    LDC "deref_mut"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DEREF_MUT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L11
+    LINENUMBER 22 L11
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DEREF_MOVE"
+    BIPUSH 11
+    LDC "deref_move"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DEREF_MOVE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L12
+    LINENUMBER 23 L12
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "FROM_SIZED"
+    BIPUSH 12
+    LDC "from_sized"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.FROM_SIZED : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L13
+    LINENUMBER 24 L13
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "INDEX"
+    BIPUSH 13
+    LDC "index"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.INDEX : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L14
+    LINENUMBER 25 L14
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "INDEX_MUT"
+    BIPUSH 14
+    LDC "index_mut"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.INDEX_MUT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L15
+    LINENUMBER 26 L15
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "PARTIAL_EQ"
+    BIPUSH 15
+    LDC "partial_eq"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.PARTIAL_EQ : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L16
+    LINENUMBER 27 L16
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "EQ"
+    BIPUSH 16
+    LDC "eq"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.EQ : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L17
+    LINENUMBER 28 L17
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "PARTIAL_ORD"
+    BIPUSH 17
+    LDC "partial_ord"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.PARTIAL_ORD : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L18
+    LINENUMBER 29 L18
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "ORD"
+    BIPUSH 18
+    LDC "ord"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.ORD : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L19
+    LINENUMBER 30 L19
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DEFAULT"
+    BIPUSH 19
+    LDC "default"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DEFAULT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L20
+    LINENUMBER 31 L20
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "OPTION"
+    BIPUSH 20
+    LDC "option"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.OPTION : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L21
+    LINENUMBER 32 L21
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "RESULT"
+    BIPUSH 21
+    LDC "result"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.RESULT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L22
+    LINENUMBER 33 L22
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "ITERATOR"
+    BIPUSH 22
+    LDC "iterator"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.ITERATOR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L23
+    LINENUMBER 34 L23
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "INTO_ITERATOR"
+    BIPUSH 23
+    LDC "into_iterator"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.INTO_ITERATOR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L24
+    LINENUMBER 35 L24
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "RANGE"
+    BIPUSH 24
+    LDC "range"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.RANGE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L25
+    LINENUMBER 36 L25
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "RANGE_FROM"
+    BIPUSH 25
+    LDC "range_from"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.RANGE_FROM : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L26
+    LINENUMBER 37 L26
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "RANGE_TO"
+    BIPUSH 26
+    LDC "range_to"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.RANGE_TO : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L27
+    LINENUMBER 38 L27
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "FUTURE"
+    BIPUSH 27
+    LDC "future"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.FUTURE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L28
+    LINENUMBER 39 L28
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "POLL"
+    BIPUSH 28
+    LDC "poll"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.POLL : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L29
+    LINENUMBER 40 L29
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "CONTROL_FLOW"
+    BIPUSH 29
+    LDC "control_flow"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.CONTROL_FLOW : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L30
+    LINENUMBER 41 L30
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "CONTEXT"
+    BIPUSH 30
+    LDC "context"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.CONTEXT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L31
+    LINENUMBER 42 L31
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "PHANTOM_DATA"
+    BIPUSH 31
+    LDC "phantom_data"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.PHANTOM_DATA : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L32
+    LINENUMBER 43 L32
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "UNSAFE_CELL"
+    BIPUSH 32
+    LDC "unsafe_cell"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.UNSAFE_CELL : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L33
+    LINENUMBER 44 L33
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "MANUALLY_DROP"
+    BIPUSH 33
+    LDC "manually_drop"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.MANUALLY_DROP : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L34
+    LINENUMBER 45 L34
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "MAYBE_UNINIT"
+    BIPUSH 34
+    LDC "maybe_uninit"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.MAYBE_UNINIT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L35
+    LINENUMBER 46 L35
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "MAYBE_NAN"
+    BIPUSH 35
+    LDC "maybe_nan"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.MAYBE_NAN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L36
+    LINENUMBER 47 L36
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "MODEL"
+    BIPUSH 36
+    LDC "model"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.MODEL : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L37
+    LINENUMBER 48 L37
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "OWNS"
+    BIPUSH 37
+    LDC "owns"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.OWNS : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L38
+    LINENUMBER 49 L38
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "NON_NULL"
+    BIPUSH 38
+    LDC "non_null"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.NON_NULL : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L39
+    LINENUMBER 50 L39
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "TABLE"
+    BIPUSH 39
+    LDC "table"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.TABLE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L40
+    LINENUMBER 51 L40
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SIMD"
+    BIPUSH 40
+    LDC "simd"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SIMD : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L41
+    LINENUMBER 52 L41
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SIMD_ELEMENT"
+    BIPUSH 41
+    LDC "simd_element"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SIMD_ELEMENT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L42
+    LINENUMBER 53 L42
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SUPPORTED_LANE_COUNT"
+    BIPUSH 42
+    LDC "supported_lane_count"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SUPPORTED_LANE_COUNT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L43
+    LINENUMBER 54 L43
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "REF_SLICE"
+    BIPUSH 43
+    LDC "ref_slice"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.REF_SLICE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L44
+    LINENUMBER 55 L44
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "MUT_SLICE"
+    BIPUSH 44
+    LDC "mut_slice"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.MUT_SLICE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L45
+    LINENUMBER 56 L45
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "REF_DYN"
+    BIPUSH 45
+    LDC "ref_dyn"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.REF_DYN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L46
+    LINENUMBER 57 L46
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "MUT_DYN"
+    BIPUSH 46
+    LDC "mut_dyn"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.MUT_DYN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L47
+    LINENUMBER 58 L47
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "PIN_DYN"
+    BIPUSH 47
+    LDC "pin_dyn"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.PIN_DYN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L48
+    LINENUMBER 59 L48
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "BOX_DYN"
+    BIPUSH 48
+    LDC "box_dyn"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.BOX_DYN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L49
+    LINENUMBER 60 L49
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "PIN_BOX_DYN"
+    BIPUSH 49
+    LDC "pin_box_dyn"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.PIN_BOX_DYN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L50
+    LINENUMBER 61 L50
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "OFFSET"
+    BIPUSH 50
+    LDC "offset"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.OFFSET : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L51
+    LINENUMBER 62 L51
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "BOX_DYN_REF"
+    BIPUSH 51
+    LDC "box_dyn_ref"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.BOX_DYN_REF : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L52
+    LINENUMBER 63 L52
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "BOX_DYN_MUT"
+    BIPUSH 52
+    LDC "box_dyn_mut"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.BOX_DYN_MUT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L53
+    LINENUMBER 64 L53
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "OVERLAP"
+    BIPUSH 53
+    LDC "overlap"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.OVERLAP : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L54
+    LINENUMBER 65 L54
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SLICE_INDEX"
+    BIPUSH 54
+    LDC "slice_index"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SLICE_INDEX : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L55
+    LINENUMBER 66 L55
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SLICE_INDEX_MUT"
+    BIPUSH 55
+    LDC "slice_index_mut"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SLICE_INDEX_MUT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L56
+    LINENUMBER 67 L56
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "ALLOCATE"
+    BIPUSH 56
+    LDC "allocate"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.ALLOCATE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L57
+    LINENUMBER 68 L57
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DYN_DROP"
+    BIPUSH 57
+    LDC "dyn_drop"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DYN_DROP : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L58
+    LINENUMBER 69 L58
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DYN_FREE"
+    BIPUSH 58
+    LDC "dyn_free"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DYN_FREE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L59
+    LINENUMBER 70 L59
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "OPEN_REF"
+    BIPUSH 59
+    LDC "open_ref"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.OPEN_REF : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L60
+    LINENUMBER 71 L60
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "OPEN_MUT"
+    BIPUSH 60
+    LDC "open_mut"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.OPEN_MUT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L61
+    LINENUMBER 72 L61
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "OPEN_BOX"
+    BIPUSH 61
+    LDC "open_box"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.OPEN_BOX : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L62
+    LINENUMBER 73 L62
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "BOX_PIN"
+    BIPUSH 62
+    LDC "box_pin"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.BOX_PIN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L63
+    LINENUMBER 74 L63
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DROP_FOR_COPY"
+    BIPUSH 63
+    LDC "drop_for_copy"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DROP_FOR_COPY : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L64
+    LINENUMBER 75 L64
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DROP_FOR_MUT"
+    BIPUSH 64
+    LDC "drop_for_mut"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DROP_FOR_MUT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L65
+    LINENUMBER 76 L65
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "CLONE_FOR_COPY"
+    BIPUSH 65
+    LDC "clone_for_copy"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.CLONE_FOR_COPY : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L66
+    LINENUMBER 77 L66
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "CLONE_FOR_ARRAY"
+    BIPUSH 66
+    LDC "clone_for_array"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.CLONE_FOR_ARRAY : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L67
+    LINENUMBER 78 L67
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "FN_MUT_FOR_FN"
+    BIPUSH 67
+    LDC "fn_mut_for_fn"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.FN_MUT_FOR_FN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L68
+    LINENUMBER 79 L68
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "FN_ONCE_FOR_FN_MUT"
+    BIPUSH 68
+    LDC "fn_once_for_fn_mut"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.FN_ONCE_FOR_FN_MUT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L69
+    LINENUMBER 80 L69
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "REF_STR"
+    BIPUSH 69
+    LDC "ref_str"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.REF_STR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L70
+    LINENUMBER 81 L70
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "REF_CSTR"
+    BIPUSH 70
+    LDC "ref_c_str"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.REF_CSTR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L71
+    LINENUMBER 82 L71
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LOCAL"
+    BIPUSH 71
+    LDC "local"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LOCAL : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L72
+    LINENUMBER 83 L72
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "UNCONDITIONAL"
+    BIPUSH 72
+    LDC "unconditional"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.UNCONDITIONAL : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L73
+    LINENUMBER 84 L73
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "RUST_BOX"
+    BIPUSH 73
+    LDC "rust_box"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.RUST_BOX : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L74
+    LINENUMBER 85 L74
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "EXTERN_FN"
+    BIPUSH 74
+    LDC "extern_fn"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.EXTERN_FN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L75
+    LINENUMBER 86 L75
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "EXTERN_FN_NEW"
+    BIPUSH 75
+    LDC "extern_fn_new"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.EXTERN_FN_NEW : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L76
+    LINENUMBER 87 L76
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DESTROY_LOCALS"
+    BIPUSH 76
+    LDC "destroy_locals"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DESTROY_LOCALS : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L77
+    LINENUMBER 88 L77
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LOOSE_PARTIAL_EQ"
+    BIPUSH 77
+    LDC "loose_partial_eq"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LOOSE_PARTIAL_EQ : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L78
+    LINENUMBER 89 L78
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LOOSE_EQ"
+    BIPUSH 78
+    LDC "loose_eq"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LOOSE_EQ : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L79
+    LINENUMBER 90 L79
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LOOSE_PARTIAL_ORD"
+    BIPUSH 79
+    LDC "loose_partial_ord"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LOOSE_PARTIAL_ORD : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L80
+    LINENUMBER 91 L80
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LOOSE_ORD"
+    BIPUSH 80
+    LDC "loose_ord"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LOOSE_ORD : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L81
+    LINENUMBER 92 L81
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LOOSE_HASH"
+    BIPUSH 81
+    LDC "loose_hash"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LOOSE_HASH : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L82
+    LINENUMBER 93 L82
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LOOSE_BY_PARTIAL_EQ"
+    BIPUSH 82
+    LDC "loose_by_partial_eq"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LOOSE_BY_PARTIAL_EQ : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L83
+    LINENUMBER 94 L83
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LOOSE_BY_EQ"
+    BIPUSH 83
+    LDC "loose_by_eq"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LOOSE_BY_EQ : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L84
+    LINENUMBER 95 L84
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LOOSE_BY_PARTIAL_ORD"
+    BIPUSH 84
+    LDC "loose_by_partial_ord"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LOOSE_BY_PARTIAL_ORD : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L85
+    LINENUMBER 96 L85
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LOOSE_BY_ORD"
+    BIPUSH 85
+    LDC "loose_by_ord"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LOOSE_BY_ORD : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L86
+    LINENUMBER 97 L86
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LOOSE_BY_HASH"
+    BIPUSH 86
+    LDC "loose_by_hash"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LOOSE_BY_HASH : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L87
+    LINENUMBER 98 L87
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SPELLED"
+    BIPUSH 87
+    LDC "spelled"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SPELLED : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L88
+    LINENUMBER 99 L88
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LETTERS"
+    BIPUSH 88
+    LDC "letters"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LETTERS : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L89
+    LINENUMBER 100 L89
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "NOT_GENERIC"
+    BIPUSH 89
+    LDC "not_generic"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.NOT_GENERIC : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L90
+    LINENUMBER 101 L90
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "TRY_FROM"
+    BIPUSH 90
+    LDC "try_from"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.TRY_FROM : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L91
+    LINENUMBER 102 L91
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "ADD"
+    BIPUSH 91
+    LDC "add"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.ADD : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L92
+    LINENUMBER 103 L92
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SUB"
+    BIPUSH 92
+    LDC "sub"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SUB : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L93
+    LINENUMBER 104 L93
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "MUL"
+    BIPUSH 93
+    LDC "mul"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.MUL : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L94
+    LINENUMBER 105 L94
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DIV"
+    BIPUSH 94
+    LDC "div"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DIV : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L95
+    LINENUMBER 106 L95
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "REM"
+    BIPUSH 95
+    LDC "rem"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.REM : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L96
+    LINENUMBER 107 L96
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "BIT_AND"
+    BIPUSH 96
+    LDC "bit_and"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.BIT_AND : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L97
+    LINENUMBER 108 L97
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "BIT_OR"
+    BIPUSH 97
+    LDC "bit_or"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.BIT_OR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L98
+    LINENUMBER 109 L98
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "BIT_XOR"
+    BIPUSH 98
+    LDC "bit_xor"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.BIT_XOR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L99
+    LINENUMBER 110 L99
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SHL"
+    BIPUSH 99
+    LDC "shl"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SHL : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L100
+    LINENUMBER 111 L100
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SHR"
+    BIPUSH 100
+    LDC "shr"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SHR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L101
+    LINENUMBER 112 L101
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "NEG"
+    BIPUSH 101
+    LDC "neg"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.NEG : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L102
+    LINENUMBER 113 L102
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "NOT"
+    BIPUSH 102
+    LDC "not"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.NOT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L103
+    LINENUMBER 114 L103
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "ADD_ASSIGN"
+    BIPUSH 103
+    LDC "add_assign"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.ADD_ASSIGN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L104
+    LINENUMBER 115 L104
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SUB_ASSIGN"
+    BIPUSH 104
+    LDC "sub_assign"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SUB_ASSIGN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L105
+    LINENUMBER 116 L105
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "MUL_ASSIGN"
+    BIPUSH 105
+    LDC "mul_assign"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.MUL_ASSIGN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L106
+    LINENUMBER 117 L106
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DIV_ASSIGN"
+    BIPUSH 106
+    LDC "div_assign"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DIV_ASSIGN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L107
+    LINENUMBER 118 L107
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "REM_ASSIGN"
+    BIPUSH 107
+    LDC "rem_assign"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.REM_ASSIGN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L108
+    LINENUMBER 119 L108
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "BIT_AND_ASSIGN"
+    BIPUSH 108
+    LDC "bit_and_assign"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.BIT_AND_ASSIGN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L109
+    LINENUMBER 120 L109
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "BIT_OR_ASSIGN"
+    BIPUSH 109
+    LDC "bit_or_assign"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.BIT_OR_ASSIGN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L110
+    LINENUMBER 121 L110
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "BIT_XOR_ASSIGN"
+    BIPUSH 110
+    LDC "bit_xor_assign"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.BIT_XOR_ASSIGN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L111
+    LINENUMBER 122 L111
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SHL_ASSIGN"
+    BIPUSH 111
+    LDC "shl_assign"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SHL_ASSIGN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L112
+    LINENUMBER 123 L112
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SHR_ASSIGN"
+    BIPUSH 112
+    LDC "shr_assign"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SHR_ASSIGN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L113
+    LINENUMBER 124 L113
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "FLOAT_CAST"
+    BIPUSH 113
+    LDC "float_cast"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.FLOAT_CAST : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L114
+    LINENUMBER 125 L114
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "TRUNCATING_CAST"
+    BIPUSH 114
+    LDC "truncating_cast"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.TRUNCATING_CAST : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L115
+    LINENUMBER 126 L115
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "ROUNDING_CAST"
+    BIPUSH 115
+    LDC "rounding_cast"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.ROUNDING_CAST : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L116
+    LINENUMBER 127 L116
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "CHECKED_INDEX"
+    BIPUSH 116
+    LDC "checked_index"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.CHECKED_INDEX : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L117
+    LINENUMBER 128 L117
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "CHECKED_INDEX_MUT"
+    BIPUSH 117
+    LDC "checked_index_mut"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.CHECKED_INDEX_MUT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L118
+    LINENUMBER 129 L118
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "RUST_F64"
+    BIPUSH 118
+    LDC "rust_f64"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.RUST_F64 : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L119
+    LINENUMBER 130 L119
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "RUST_REF_SLICE"
+    BIPUSH 119
+    LDC "rust_ref_slice"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.RUST_REF_SLICE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L120
+    LINENUMBER 131 L120
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "RUST_MUT_SLICE"
+    BIPUSH 120
+    LDC "rust_mut_slice"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.RUST_MUT_SLICE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L121
+    LINENUMBER 132 L121
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "RANGE_INCLUSIVE"
+    BIPUSH 121
+    LDC "range_inclusive"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.RANGE_INCLUSIVE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L122
+    LINENUMBER 133 L122
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "RANGE_TO_INCLUSIVE"
+    BIPUSH 122
+    LDC "range_to_inclusive"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.RANGE_TO_INCLUSIVE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L123
+    LINENUMBER 134 L123
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "RANGE_FULL"
+    BIPUSH 123
+    LDC "range_full"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.RANGE_FULL : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L124
+    LINENUMBER 135 L124
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "INTO_ITERATOR_FOR_ITERATOR"
+    BIPUSH 124
+    LDC "into_iterator_for_iterator"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.INTO_ITERATOR_FOR_ITERATOR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L125
+    LINENUMBER 136 L125
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "PATTERN"
+    BIPUSH 125
+    LDC "pattern"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.PATTERN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L126
+    LINENUMBER 137 L126
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "PATTERN_FOR_CLOSURE"
+    BIPUSH 126
+    LDC "pattern_for_closure"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.PATTERN_FOR_CLOSURE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L127
+    LINENUMBER 138 L127
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "WRAPPING_ADD"
+    BIPUSH 127
+    LDC "wrapping_add"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.WRAPPING_ADD : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L128
+    LINENUMBER 139 L128
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "WRAPPING_SUB"
+    SIPUSH 128
+    LDC "wrapping_sub"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.WRAPPING_SUB : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L129
+    LINENUMBER 140 L129
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "OVERFLOWING_MUL"
+    SIPUSH 129
+    LDC "overflowing_mul"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.OVERFLOWING_MUL : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L130
+    LINENUMBER 141 L130
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LEADING_ZEROS"
+    SIPUSH 130
+    LDC "leading_zeros"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LEADING_ZEROS : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L131
+    LINENUMBER 142 L131
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "CHOOSE_BITS"
+    SIPUSH 131
+    LDC "choose_bits"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.CHOOSE_BITS : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L132
+    LINENUMBER 143 L132
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "FAILED_OPERATOR"
+    SIPUSH 132
+    LDC "failed_operator"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.FAILED_OPERATOR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L133
+    LINENUMBER 144 L133
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DEREF_SLICE"
+    SIPUSH 133
+    LDC "deref_slice"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DEREF_SLICE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L134
+    LINENUMBER 145 L134
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DEREF_SLICE_MUT"
+    SIPUSH 134
+    LDC "deref_slice_mut"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DEREF_SLICE_MUT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L135
+    LINENUMBER 146 L135
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DEREF_STR"
+    SIPUSH 135
+    LDC "deref_str"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DEREF_STR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L136
+    LINENUMBER 147 L136
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DEREF_UNSIZED"
+    SIPUSH 136
+    LDC "deref_unsized"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DEREF_UNSIZED : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L137
+    LINENUMBER 148 L137
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DEREF_UNSIZED_MUT"
+    SIPUSH 137
+    LDC "deref_unsized_mut"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DEREF_UNSIZED_MUT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L138
+    LINENUMBER 149 L138
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "FROM_ARRAY"
+    SIPUSH 138
+    LDC "from_array"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.FROM_ARRAY : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L139
+    LINENUMBER 150 L139
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DYN_FN_ONCE"
+    SIPUSH 139
+    LDC "dyn_fn_once"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DYN_FN_ONCE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L140
+    LINENUMBER 151 L140
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SUBSLICE"
+    SIPUSH 140
+    LDC "subslice"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SUBSLICE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L141
+    LINENUMBER 152 L141
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "FROM"
+    SIPUSH 141
+    LDC "from"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.FROM : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L142
+    LINENUMBER 153 L142
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "CHECKED_SUBSLICE"
+    SIPUSH 142
+    LDC "checked_subslice"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.CHECKED_SUBSLICE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L143
+    LINENUMBER 154 L143
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "INTO"
+    SIPUSH 143
+    LDC "into"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.INTO : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L144
+    LINENUMBER 155 L144
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "INTO_BY_FROM"
+    SIPUSH 144
+    LDC "into_by_from"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.INTO_BY_FROM : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L145
+    LINENUMBER 156 L145
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "HASH"
+    SIPUSH 145
+    LDC "hash"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.HASH : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L146
+    LINENUMBER 157 L146
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "REPORT"
+    SIPUSH 146
+    LDC "report"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.REPORT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L147
+    LINENUMBER 158 L147
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "EXIT_STATUS"
+    SIPUSH 147
+    LDC "exit_status"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.EXIT_STATUS : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L148
+    LINENUMBER 159 L148
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "ENTER_MAIN"
+    SIPUSH 148
+    LDC "enter_main"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.ENTER_MAIN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L149
+    LINENUMBER 160 L149
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LEAVE_MAIN"
+    SIPUSH 149
+    LDC "leave_main"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LEAVE_MAIN : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L150
+    LINENUMBER 161 L150
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "RANGE_INCLUSIVE_NEW"
+    SIPUSH 150
+    LDC "range_inclusive_new"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.RANGE_INCLUSIVE_NEW : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L151
+    LINENUMBER 162 L151
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "BOX_FROM_ERROR"
+    SIPUSH 151
+    LDC "box_from_error"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.BOX_FROM_ERROR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L152
+    LINENUMBER 163 L152
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SHIFT_AMOUNT"
+    SIPUSH 152
+    LDC "shift_amount"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SHIFT_AMOUNT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L153
+    LINENUMBER 164 L153
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "SATURATING_CAST"
+    SIPUSH 153
+    LDC "saturating_cast"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.SATURATING_CAST : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L154
+    LINENUMBER 165 L154
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "RAW_TAG"
+    SIPUSH 154
+    LDC "raw_tag"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.RAW_TAG : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L155
+    LINENUMBER 166 L155
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "PIN_REF"
+    SIPUSH 155
+    LDC "pin_ref"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.PIN_REF : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L156
+    LINENUMBER 167 L156
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "PIN_SLICE"
+    SIPUSH 156
+    LDC "pin_slice"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.PIN_SLICE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L157
+    LINENUMBER 168 L157
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "ON_ACCOUNT"
+    SIPUSH 157
+    LDC "on_account"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.ON_ACCOUNT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L158
+    LINENUMBER 169 L158
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "IS_ENUM"
+    SIPUSH 158
+    LDC "is_enum"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.IS_ENUM : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L159
+    LINENUMBER 170 L159
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "INTO_FUTURE"
+    SIPUSH 159
+    LDC "into_future"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.INTO_FUTURE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L160
+    LINENUMBER 171 L160
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "FMT_WRITE"
+    SIPUSH 160
+    LDC "fmt_write"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.FMT_WRITE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L161
+    LINENUMBER 172 L161
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LOOSE_BORROW"
+    SIPUSH 161
+    LDC "loose_borrow"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LOOSE_BORROW : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L162
+    LINENUMBER 173 L162
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LOOSE_EQUIVALENT"
+    SIPUSH 162
+    LDC "loose_equivalent"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LOOSE_EQUIVALENT : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L163
+    LINENUMBER 174 L163
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "LOOSE_COMPARABLE"
+    SIPUSH 163
+    LDC "loose_comparable"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.LOOSE_COMPARABLE : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L164
+    LINENUMBER 175 L164
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "FN_PTR"
+    SIPUSH 164
+    LDC "fn_ptr"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.FN_PTR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L165
+    LINENUMBER 176 L165
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "DEBUG_FOR_FN_PTR"
+    SIPUSH 165
+    LDC "debug_for_fn_ptr"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.DEBUG_FOR_FN_PTR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L166
+    LINENUMBER 177 L166
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "POINTER_FOR_FN_PTR"
+    SIPUSH 166
+    LDC "pointer_for_fn_ptr"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.POINTER_FOR_FN_PTR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L167
+    LINENUMBER 178 L167
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "PARTIAL_EQ_FOR_FN_PTR"
+    SIPUSH 167
+    LDC "partial_eq_for_fn_ptr"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.PARTIAL_EQ_FOR_FN_PTR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L168
+    LINENUMBER 179 L168
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "EQ_FOR_FN_PTR"
+    SIPUSH 168
+    LDC "eq_for_fn_ptr"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.EQ_FOR_FN_PTR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L169
+    LINENUMBER 180 L169
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "PARTIAL_ORD_FOR_FN_PTR"
+    SIPUSH 169
+    LDC "partial_ord_for_fn_ptr"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.PARTIAL_ORD_FOR_FN_PTR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L170
+    LINENUMBER 181 L170
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "ORD_FOR_FN_PTR"
+    SIPUSH 170
+    LDC "ord_for_fn_ptr"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.ORD_FOR_FN_PTR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+   L171
+    LINENUMBER 182 L171
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem
+    DUP
+    LDC "HASH_FOR_FN_PTR"
+    SIPUSH 171
+    LDC "hash_for_fn_ptr"
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem.<init> (Ljava/lang/String;ILjava/lang/String;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.HASH_FOR_FN_PTR : Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+    INVOKESTATIC com/anthropic/rattle/ide/rattle/types/LangItem.$values ()[Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.$VALUES : [Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+    GETSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.$VALUES : [Lcom/anthropic/rattle/ide/rattle/types/LangItem;
+    CHECKCAST [Ljava/lang/Enum;
+    INVOKESTATIC kotlin/enums/EnumEntriesKt.enumEntries ([Ljava/lang/Enum;)Lkotlin/enums/EnumEntries;
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.$ENTRIES : Lkotlin/enums/EnumEntries;
+    NEW com/anthropic/rattle/ide/rattle/types/LangItem$Companion
+    DUP
+    ACONST_NULL
+    INVOKESPECIAL com/anthropic/rattle/ide/rattle/types/LangItem$Companion.<init> (Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.Companion : Lcom/anthropic/rattle/ide/rattle/types/LangItem$Companion;
+   L172
+    LINENUMBER 196 L172
+    INVOKESTATIC com/anthropic/rattle/ide/rattle/types/LangItem.getEntries ()Lkotlin/enums/EnumEntries;
+    CHECKCAST java/lang/Iterable
+    ASTORE 0
+    NOP
+   L173
+    ICONST_0
+    ISTORE 1
+   L174
+    LINENUMBER 203 L174
+    ALOAD 0
+    BIPUSH 10
+    INVOKESTATIC kotlin/collections/CollectionsKt.collectionSizeOrDefault (Ljava/lang/Iterable;I)I
+    INVOKESTATIC kotlin/collections/MapsKt.mapCapacity (I)I
+    BIPUSH 16
+    INVOKESTATIC kotlin/ranges/RangesKt.coerceAtLeast (II)I
+    ISTORE 2
+   L175
+    LINENUMBER 204 L175
+    ALOAD 0
+    ASTORE 3
+    NEW java/util/LinkedHashMap
+    DUP
+    ILOAD 2
+    INVOKESPECIAL java/util/LinkedHashMap.<init> (I)V
+    CHECKCAST java/util/Map
+    ASTORE 4
+   L176
+    ICONST_0
+    ISTORE 5
+   L177
+    LINENUMBER 205 L177
+    ALOAD 3
+    INVOKEINTERFACE java/lang/Iterable.iterator ()Ljava/util/Iterator; (itf)
+    ASTORE 6
+   L178
+    ALOAD 6
+    INVOKEINTERFACE java/util/Iterator.hasNext ()Z (itf)
+    IFEQ L179
+    ALOAD 6
+    INVOKEINTERFACE java/util/Iterator.next ()Ljava/lang/Object; (itf)
+    ASTORE 7
+   L180
+    LINENUMBER 206 L180
+    ALOAD 4
+    ALOAD 7
+    CHECKCAST com/anthropic/rattle/ide/rattle/types/LangItem
+    ASTORE 8
+    ASTORE 10
+   L181
+    ICONST_0
+    ISTORE 9
+   L182
+    LINENUMBER 196 L182
+    ALOAD 8
+    GETFIELD com/anthropic/rattle/ide/rattle/types/LangItem.attribute : Ljava/lang/String;
+    NOP
+    GOTO L183
+   L183
+    ASTORE 11
+    ALOAD 10
+    ALOAD 11
+   L184
+    LINENUMBER 206 L184
+    ALOAD 7
+    INVOKEINTERFACE java/util/Map.put (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; (itf)
+    POP
+   L185
+    GOTO L178
+   L179
+    LINENUMBER 208 L179
+    ALOAD 4
+   L186
+    LINENUMBER 204 L186
+    NOP
+    GOTO L187
+   L187
+   L188
+    LINENUMBER 196 L188
+    PUTSTATIC com/anthropic/rattle/ide/rattle/types/LangItem.BY_ATTRIBUTE : Ljava/util/Map;
+    RETURN
+   L189
+    LOCALVARIABLE $i$a$-associateBy-LangItem$Companion$BY_ATTRIBUTE$1 I L182 L183 9
+    LOCALVARIABLE it Lcom/anthropic/rattle/ide/rattle/types/LangItem; L181 L183 8
+    LOCALVARIABLE element$iv$iv Ljava/lang/Object; L180 L185 7
+    LOCALVARIABLE $i$f$associateByTo I L177 L186 5
+    LOCALVARIABLE $this$associateByTo$iv$iv Ljava/lang/Iterable; L176 L186 3
+    LOCALVARIABLE destination$iv$iv Ljava/util/Map; L176 L186 4
+    LOCALVARIABLE $i$f$associateBy I L174 L187 1
+    LOCALVARIABLE capacity$iv I L175 L187 2
+    LOCALVARIABLE $this$associateBy$iv Ljava/lang/Iterable; L173 L187 0
+    MAXSTACK = 5
+    MAXLOCALS = 12
+
+File is unknown
+The root cause java.lang.OutOfMemoryError was thrown at: org.jetbrains.org.objectweb.asm.tree.analysis.Frame.<init>(Frame.java:96)
+	at org.jetbrains.kotlin.codegen.TransformationMethodVisitor.visitEnd(TransformationMethodVisitor.kt:74)
+	at org.jetbrains.org.objectweb.asm.MethodVisitor.visitEnd(MethodVisitor.java:796)
+	at org.jetbrains.org.objectweb.asm.tree.MethodNode.accept(MethodNode.java:770)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ClassCodegen.generateMethod(ClassCodegen.kt:517)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ClassCodegen.generate(ClassCodegen.kt:176)
+	at org.jetbrains.kotlin.backend.jvm.JvmIrCodegenFactory.generateFile(JvmIrCodegenFactory.kt:223)
+	at org.jetbrains.kotlin.backend.jvm.JvmIrCodegenFactory.invokeCodegen(JvmIrCodegenFactory.kt:190)
+	at org.jetbrains.kotlin.cli.pipeline.jvm.JvmCodegenPipelinePhase.executePhase(JvmCodegenPipelinePhase.kt:27)
+	at org.jetbrains.kotlin.cli.pipeline.jvm.JvmCodegenPipelinePhase.executePhase(JvmCodegenPipelinePhase.kt:14)
+	at org.jetbrains.kotlin.cli.pipeline.PipelinePhase.phaseBody(PipelinePhase.kt:60)
+	at org.jetbrains.kotlin.cli.pipeline.PipelinePhase.phaseBody(PipelinePhase.kt:50)
+	at org.jetbrains.kotlin.config.phaser.NamedCompilerPhase.invoke(CompilerPhase.kt:102)
+	at org.jetbrains.kotlin.backend.common.phaser.CompositePhase.invoke(PhaseBuilders.kt:22)
+	at org.jetbrains.kotlin.config.phaser.CompilerPhaseKt.invokeToplevel(CompilerPhase.kt:53)
+	at org.jetbrains.kotlin.cli.pipeline.AbstractCliPipeline.runPhasedPipeline(AbstractCliPipeline.kt:134)
+	at org.jetbrains.kotlin.cli.pipeline.AbstractCliPipeline.executeAndReturnPipeLineArtifact(AbstractCliPipeline.kt:88)
+	at org.jetbrains.kotlin.cli.pipeline.AbstractCliPipeline.executeAndReturnPipeLineArtifact$default(AbstractCliPipeline.kt:48)
+	at org.jetbrains.kotlin.cli.pipeline.AbstractCliPipeline.execute(AbstractCliPipeline.kt:39)
+	at org.jetbrains.kotlin.cli.jvm.K2JVMCompiler.doExecutePhased(K2JVMCompiler.kt:30)
+	at org.jetbrains.kotlin.cli.jvm.K2JVMCompiler.doExecutePhased(K2JVMCompiler.kt:21)
+	at org.jetbrains.kotlin.cli.common.CLICompiler.exec(CLICompiler.kt:146)
+	at org.jetbrains.kotlin.incremental.IncrementalJvmCompilerRunnerBase.runCompiler(IncrementalJvmCompilerRunnerBase.kt:228)
+	at org.jetbrains.kotlin.incremental.IncrementalJvmCompilerRunnerBase.runCompiler(IncrementalJvmCompilerRunnerBase.kt:55)
+	at org.jetbrains.kotlin.incremental.IncrementalCompilerRunner.doCompile(IncrementalCompilerRunner.kt:624)
+	at org.jetbrains.kotlin.incremental.IncrementalCompilerRunner.compileImpl(IncrementalCompilerRunner.kt:530)
+	at org.jetbrains.kotlin.incremental.IncrementalCompilerRunner.compileNonIncrementally(IncrementalCompilerRunner.kt:369)
+	at org.jetbrains.kotlin.incremental.IncrementalCompilerRunner.compile(IncrementalCompilerRunner.kt:172)
+	at org.jetbrains.kotlin.daemon.CompileServiceImplBase.execIncrementalCompiler(CompileServiceImpl.kt:808)
+	at org.jetbrains.kotlin.daemon.CompileServiceImplBase.access$execIncrementalCompiler(CompileServiceImpl.kt:102)
+	at org.jetbrains.kotlin.daemon.CompileServiceImpl.compile(CompileServiceImpl.kt:2085)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:351)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:166)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:543)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:744)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.lang.OutOfMemoryError: GC overhead limit exceeded
+	at org.jetbrains.org.objectweb.asm.tree.analysis.Frame.<init>(Frame.java:96)
+	at org.jetbrains.kotlin.codegen.optimization.common.FastMethodAnalyzer._init_$lambda$0(FastMethodAnalyzer.kt:47)
+	at org.jetbrains.kotlin.codegen.optimization.common.FastMethodAnalyzer$$Lambda/0x00000ff0019867b8.invoke(Unknown Source)
+	at org.jetbrains.kotlin.codegen.optimization.common.FastAnalyzer.fullMergeControlFlowEdge(FastAnalyzer.kt:233)
+	at org.jetbrains.kotlin.codegen.optimization.common.FastAnalyzer.mergeControlFlowEdge(FastAnalyzer.kt:216)
+	at org.jetbrains.kotlin.codegen.optimization.common.FastAnalyzer.processControlFlowEdge(FastAnalyzer.kt:208)
+	at org.jetbrains.kotlin.codegen.optimization.common.FastAnalyzer.processControlFlowEdge$default(FastAnalyzer.kt:206)
+	at org.jetbrains.kotlin.codegen.optimization.common.FastAnalyzer.visitOpInsn(FastAnalyzer.kt:292)
+	at org.jetbrains.kotlin.codegen.optimization.common.FastAnalyzer.visitMeaningfulInstruction(FastAnalyzer.kt:281)
+	at org.jetbrains.kotlin.codegen.optimization.common.FastAnalyzer.analyzeInstruction(FastAnalyzer.kt:113)
+	at org.jetbrains.kotlin.codegen.optimization.common.FastAnalyzer.analyzeMainLoop(FastAnalyzer.kt:74)
+	at org.jetbrains.kotlin.codegen.optimization.common.FastAnalyzer.analyze(FastAnalyzer.kt:53)
+	at org.jetbrains.kotlin.codegen.optimization.transformer.MethodTransformer.analyze(MethodTransformer.java:36)
+	at org.jetbrains.kotlin.codegen.optimization.ConstantConditionEliminationMethodTransformer$ConstantConditionsOptimization.runOnce(ConstantConditionEliminationMethodTransformer.kt:61)
+	at org.jetbrains.kotlin.codegen.optimization.ConstantConditionEliminationMethodTransformer.transform(ConstantConditionEliminationMethodTransformer.kt:44)
+	at org.jetbrains.kotlin.codegen.optimization.transformer.CompositeMethodTransformer.transform(CompositeMethodTransformer.kt:25)
+	at org.jetbrains.kotlin.codegen.optimization.OptimizationMethodVisitor.performTransformations(OptimizationMethodVisitor.kt:74)
+	at org.jetbrains.kotlin.codegen.TransformationMethodVisitor.visitEnd(TransformationMethodVisitor.kt:52)
+	at org.jetbrains.org.objectweb.asm.MethodVisitor.visitEnd(MethodVisitor.java:796)
+	at org.jetbrains.org.objectweb.asm.tree.MethodNode.accept(MethodNode.java:770)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ClassCodegen.generateMethod(ClassCodegen.kt:517)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ClassCodegen.generate(ClassCodegen.kt:176)
+	at org.jetbrains.kotlin.backend.jvm.JvmIrCodegenFactory.generateFile(JvmIrCodegenFactory.kt:223)
+	at org.jetbrains.kotlin.backend.jvm.JvmIrCodegenFactory.invokeCodegen(JvmIrCodegenFactory.kt:190)
+	at org.jetbrains.kotlin.cli.pipeline.jvm.JvmCodegenPipelinePhase.executePhase(JvmCodegenPipelinePhase.kt:27)
+	at org.jetbrains.kotlin.cli.pipeline.jvm.JvmCodegenPipelinePhase.executePhase(JvmCodegenPipelinePhase.kt:14)
+	at org.jetbrains.kotlin.cli.pipeline.PipelinePhase.phaseBody(PipelinePhase.kt:60)
+	at org.jetbrains.kotlin.cli.pipeline.PipelinePhase.phaseBody(PipelinePhase.kt:50)
+	at org.jetbrains.kotlin.config.phaser.NamedCompilerPhase.invoke(CompilerPhase.kt:102)
+	at org.jetbrains.kotlin.backend.common.phaser.CompositePhase.invoke(PhaseBuilders.kt:22)
+	at org.jetbrains.kotlin.config.phaser.CompilerPhaseKt.invokeToplevel(CompilerPhase.kt:53)
+	at org.jetbrains.kotlin.cli.pipeline.AbstractCliPipeline.runPhasedPipeline(AbstractCliPipeline.kt:134)
+
+

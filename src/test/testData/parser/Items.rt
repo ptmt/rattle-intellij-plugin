@@ -1,0 +1,44 @@
+#![never_panics]
+
+use std::io::{self, Errno as E, fmt::*};
+use ::core::mem;
+pub(crate) use super::a::b as _;
+extern crate alloc as heap;
+
+pub const unsafe extern "C" fn f<'a, T: Copy + 'a, const N: usize = 4, level l>(&'a mut self, mut a: [T; N], (b, c): (u8, u8)) -> Option<T>
+    where T: Clone, for<'b> &'b T: Into<u8>, 'a: 'static logic l
+    ghost model: { specs.Model }
+    requires* known { a ≤ 100 }
+    ensures { result ≡ a }
+{
+    a
+}
+
+pub struct Point<T = u8> { pub x: T, pin y: T, pub(in crate::a) ghost ok: { IsOk x } }
+struct Pair(pub u8, pin Other);
+struct Unit;
+pub enum Kind<T> { #[default] Plain, Tuple(T, u8), Named { a: T }, Valued = 1 << 2 }
+
+pub unsafe trait Shape<T>: Sized + 'static where T: Copy {
+    type Item<'a>: Iterator<Item = T> + 'a where Self: 'a;
+    const LIMIT: usize;
+    ghost Value: { Type 0 } = { λ _. ⊤ };
+    final fn area(&self) -> u32;
+    fn twice(self: Box<Self>) -> u32 { 2 }
+}
+
+impl<T> !Send for Point<T> {}
+pub impl<T: Shape<u8>> Shape<T> for [T] as Slices where T: Copy {
+    type Item<'a> = core::slice::Iter<'a, T> where Self: 'a;
+    ghost { from Rattle.specs use Shape };
+    safe fn table() -> Option<[u32; 16]> { None }
+}
+
+mod inner;
+pub mod outer { #![allow(unused)] static mut COUNT: u32 = 0; const _: () = (); }
+type Alias<T> = Result<T, Box<dyn Error + Send>>;
+unsafe extern "C" { safe fn name_length(index: usize) -> usize; pub static ERRNO: i32; }
+macro_rules! ladder { ($a:ident) => { fn inside() {} }; }
+ladder! { x }
+thread_local!(static X: u8 = 0);
+asm fn same(x: u8) -> u8 ensures { result ≡ x } for "x86-64-v3" { specs.copy } { x }

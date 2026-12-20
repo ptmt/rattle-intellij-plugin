@@ -1,0 +1,6 @@
+<idea-plugin>
+    <extensions defaultExtensionNs="org.jetbrains.bazel">
+        <indexableContentContributor
+                implementation="com.anthropic.rattle.ide.bazel.RattleBazelIndexableContentContributor"/>
+    </extensions>
+</idea-plugin>
